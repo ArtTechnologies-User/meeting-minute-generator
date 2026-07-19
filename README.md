@@ -87,6 +87,17 @@ The Meeting Minute Generator is just the starting point. Looking ahead, I have s
 
 The goal is to make meetings universally productive, ensuring that every conversation wraps up with clarity, accountability, and actionable outcomes.
 
+## How Codex and GPT‑5.6 Accelerated Development
+
+- **Codex CLI**: Used to scaffold the Node.js project quickly, generate boilerplate code, and handle repetitive tasks like `.env` setup and error handling. This saved hours of manual coding.  
+- **GPT‑5.6**: Powered the natural language processing to transform raw transcripts into structured minutes. Its ability to identify agenda, blockers, and action items made the output far more useful than generic summaries.  
+- **Key Decisions**:
+  - Chose GPT‑4o‑mini for lightweight tasks and GPT‑3.5‑turbo as a fallback when quotas were hit.  
+  - Designed a demo fallback mode so the app always produces output, even without API credits.  
+  - Structured minutes into clear categories (Agenda, Updates, Blockers, Decisions, Action Items) to maximize usability.  
+
+
+
 ## 🔗 Try it out
 
 ### 1. Clone the repository
